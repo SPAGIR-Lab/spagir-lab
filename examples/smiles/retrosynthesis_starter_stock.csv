@@ -1,0 +1,25 @@
+smiles,name,category
+O=C(O)c1ccccc1O,Salicylic acid,aromatic_acid
+CC(=O)OC(C)=O,Acetic anhydride,acylating_agent
+CC(=O)O,Acetic acid,carboxylic_acid
+CCO,Ethanol,alcohol
+CO,Methanol,alcohol
+CC(C)O,Isopropanol,alcohol
+CC(C)Cc1ccccc1,Isobutylbenzene,hydrocarbon
+Nc1ccc(O)cc1,4-Aminophenol,aniline
+O=C(O)c1ccc(N)cc1,4-Aminobenzoic acid,aromatic_acid
+c1ccccc1,Benzene,aromatic
+Cc1ccccc1,Toluene,aromatic
+Oc1ccccc1,Phenol,phenol
+Nc1ccccc1,Aniline,aniline
+CC(=O)Cl,Acetyl chloride,acyl_halide
+CCN(CC)CC,Triethylamine,base
+ClCC(=O)Cl,Chloroacetyl chloride,acyl_halide
+CCNCC,Diethylamine,amine
+Cc1cccc(C)c1N,2_6-Dimethylaniline,aniline
+O=Cc1ccccc1,Benzaldehyde,aldehyde
+CC(=O)C,Acetone,ketone
+O=C(O)C(=O)O,Oxalic acid,dicarboxylic_acid
+O=S(=O)(O)O,Sulfuric acid,acid_catalyst
+[Na+].[OH-],Sodium hydroxide,base
+Cl,Hydrochloric acid,acid
