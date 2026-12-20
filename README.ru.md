@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/reactor.jpg" alt="SPAGIR Lab — Интерактивная химическая лаборатория" width="100%" />
+  <img src="./assets/overview.jpg" alt="SPAGIR Lab — Интерактивная химическая лаборатория" width="100%" />
 </p>
 
 # SPAGIR Lab — Открытая документация, наборы SMILES и трекер обратной связи

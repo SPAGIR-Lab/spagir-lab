@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/reactor.jpg" alt="SPAGIR Lab — Interactive Chemistry Workspace" width="100%" />
+  <img src="./assets/overview.jpg" alt="SPAGIR Lab — Interactive Chemistry Workspace" width="100%" />
 </p>
 
 # SPAGIR Lab — Public Hub, Datasets & Documentation
